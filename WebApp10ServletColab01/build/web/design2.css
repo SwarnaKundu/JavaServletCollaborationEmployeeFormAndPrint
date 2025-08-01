@@ -1,0 +1,82 @@
+.heading1
+{
+    width:720px;
+    height:60px;
+    line-height: 60px;
+    text-align: center;
+    background: burlywood;
+    color: blue;
+    font-family: "verdana";
+    font-size: 18pt;
+    font-weight: bold;
+    border: 2px solid black;
+}
+.heading2
+{
+    width:720px;
+    height:40px;
+    line-height: 40px;
+    text-align: center;
+    background: gold;
+    color: green;
+    font-family: "verdana";
+    font-size: 16pt;
+    font-weight: bold;
+    border: 2px solid black;
+}
+.maincontent
+{
+    width:700px;
+    height:200px;
+    text-align: left;
+    background: bisque;
+    color: black;
+    font-family: "courier new";
+    font-size: 18pt;
+    font-weight: bold;
+    padding-left: 20px;
+    padding-top: 20px;
+    border: 2px solid black;
+}
+.buttoncontent
+{
+    width:720px;
+    height:50px;
+    line-height: 50px;
+    text-align: center;
+    background: aquamarine;
+    border: 2px solid black;
+}
+.formatText
+{
+    height: 25px;
+    margin-bottom:10px;
+    color: blue;
+    font-family: "verdana";
+    font-size: 12pt;
+    font-weight: bold;
+    border: 1px solid black;
+    text-align: center;
+}
+.formatText1
+{
+    width: 180px;
+}
+.formatText2
+{
+    width: 280px;
+}.formatText3
+{
+    width: 552px;
+}
+.formatButton
+{
+    width: 120px;
+    height: 30px;
+    font-family: "verdana";
+    font-size: 12pt;
+    font-weight: bold;
+    border: 1px solid black;
+    resize: none;
+}
+
